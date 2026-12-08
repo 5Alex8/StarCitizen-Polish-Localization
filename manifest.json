@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0",
+  "project": {
+    "id": "APSC",
+    "name": "Akademia Polskiego Star Citizena",
+    "author": "Alex",
+    "repository": "https://github.com/5Alex8/StarCitizen-Polish-Localization"
+  },
+  "release": {
+    "available": true,
+    "gameVersion": "4.10.3",
+    "gameBuild": "13165946",
+    "compatibleBuilds": [
+      "13165946",
+      "13220821"
+    ],
+    "localizationVersion": "1.0.0",
+    "publishedAt": "2026-12-08T08:24:50Z"
+  },
+  "distribution": {
+    "sourceEnvironment": "LIVE",
+    "targetEnvironments": [
+      "LIVE",
+      "PTU"
+    ],
+    "commit": "491efb4b750501fbefbcd46484b5d4ab46a76dc3"
+  },
+  "configuration": {
+    "path": "LIVE/user.cfg",
+    "sha256": "0d768d064f00d76277ac3cecef6149a425b9e07c4499022202ef17d407b74fb9",
+    "sizeBytes": 55
+  },
+  "variants": [
+    {
+      "id": "PL-DIA",
+      "name": "Polski z pełnymi znakami diakrytycznymi",
+      "description": "Polska lokalizacja z pełnymi znakami diakrytycznymi.",
+      "available": true,
+      "path": "LIVE/PL-DIA/global.ini",
+      "sha256": "31dec170c68677dcf6558ea7ec186084ebcf906ac68925ae9abaaa329e1ce7c9",
+      "sizeBytes": 12771190
+    },
+    {
+      "id": "PL-NODIA",
+      "name": "Polski z ograniczonym użyciem znaków diakrytycznych",
+      "description": "Polska lokalizacja z ograniczonym użyciem znaków diakrytycznych dla zwiększenia zgodności z interfejsami gry.",
+      "available": true,
+      "path": "LIVE/PL-NODIA/global.ini",
+      "sha256": "d5ffe8ab2d6595d6186f43b9ff5f237c87689d623170d8b3e033687f1c5385dc",
+      "sizeBytes": 12552059
+    },
+    {
+      "id": "PL-EN-DIA",
+      "name": "Polsko-angielski z pełnymi znakami diakrytycznymi",
+      "description": "Lokalizacja polsko-angielska z pełnymi znakami diakrytycznymi.",
+      "available": true,
+      "path": "LIVE/PL-EN-DIA/global.ini",
+      "sha256": "8648328af6a2d05d4297352ec0c3a5236751f26a894406498b9b220e2e2b1f9c",
+      "sizeBytes": 12761624
+    },
+    {
+      "id": "PL-EN-NODIA",
+      "name": "Polsko-angielski z ograniczonym użyciem znaków diakrytycznych",
+      "description": "Lokalizacja polsko-angielska z ograniczonym użyciem znaków diakrytycznych dla zwiększenia zgodności z interfejsami gry.",
+      "available": true,
+      "path": "LIVE/PL-EN-NODIA/global.ini",
+      "sha256": "e3ac1f138da70d4695769dd3fc2b76582f617b712c38820188de6c799d0d3b44",
+      "sizeBytes": 12542494
+    }
+  ]
+}
