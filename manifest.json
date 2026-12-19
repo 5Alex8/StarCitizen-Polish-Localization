@@ -8,14 +8,13 @@
   },
   "release": {
     "available": true,
-    "gameVersion": "4.10.3",
-    "gameBuild": "13165946",
+    "gameVersion": "5.0.0",
+    "gameBuild": "13468618",
     "compatibleBuilds": [
-      "13165946",
-      "13220821"
+      "13468618"
     ],
-    "localizationVersion": "1.0.0",
-    "publishedAt": "2026-12-08T08:24:50Z"
+    "localizationVersion": "2.0.0",
+    "publishedAt": "2026-12-19T21:43:11Z"
   },
   "distribution": {
     "sourceEnvironment": "LIVE",
@@ -23,7 +22,7 @@
       "LIVE",
       "PTU"
     ],
-    "commit": "491efb4b750501fbefbcd46484b5d4ab46a76dc3"
+    "commit": "ea9525642d7fb621e3a0f193927b18476386390c"
   },
   "configuration": {
     "path": "LIVE/user.cfg",
@@ -37,8 +36,8 @@
       "description": "Polska lokalizacja z pełnymi znakami diakrytycznymi.",
       "available": true,
       "path": "LIVE/PL-DIA/global.ini",
-      "sha256": "31dec170c68677dcf6558ea7ec186084ebcf906ac68925ae9abaaa329e1ce7c9",
-      "sizeBytes": 12771190
+      "sha256": "1d9c8daad290321307bb3a041d7d5ec4c0fe71eb9d2d322d7976660ed4f2c7d1",
+      "sizeBytes": 13211966
     },
     {
       "id": "PL-NODIA",
@@ -46,8 +45,8 @@
       "description": "Polska lokalizacja z ograniczonym użyciem znaków diakrytycznych dla zwiększenia zgodności z interfejsami gry.",
       "available": true,
       "path": "LIVE/PL-NODIA/global.ini",
-      "sha256": "d5ffe8ab2d6595d6186f43b9ff5f237c87689d623170d8b3e033687f1c5385dc",
-      "sizeBytes": 12552059
+      "sha256": "f83c6c7bc63b981b0e31a5263dda24346a3be608af10920f92a7773c564c4335",
+      "sizeBytes": 12944119
     },
     {
       "id": "PL-EN-DIA",
@@ -55,8 +54,8 @@
       "description": "Lokalizacja polsko-angielska z pełnymi znakami diakrytycznymi.",
       "available": true,
       "path": "LIVE/PL-EN-DIA/global.ini",
-      "sha256": "8648328af6a2d05d4297352ec0c3a5236751f26a894406498b9b220e2e2b1f9c",
-      "sizeBytes": 12761624
+      "sha256": "32332fffdf34473bac5588f2e5e3d4968dcf133c54038084169e3f3da50a8512",
+      "sizeBytes": 13202400
     },
     {
       "id": "PL-EN-NODIA",
@@ -64,8 +63,8 @@
       "description": "Lokalizacja polsko-angielska z ograniczonym użyciem znaków diakrytycznych dla zwiększenia zgodności z interfejsami gry.",
       "available": true,
       "path": "LIVE/PL-EN-NODIA/global.ini",
-      "sha256": "e3ac1f138da70d4695769dd3fc2b76582f617b712c38820188de6c799d0d3b44",
-      "sizeBytes": 12542494
+      "sha256": "1f6a1d9290ba1f62b748ac61da396783bcc97458c940e32620148da8ff08238e",
+      "sizeBytes": 12936778
     }
   ]
 }
