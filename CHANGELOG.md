@@ -7,6 +7,35 @@ Niniejszy dokument zawiera historię oficjalnych wydań polskiej lokalizacji Sta
 
 ---
 
+## [2.0.0] – 2026-12-19
+
+Polska lokalizacja aktualizacji Star Citizen Alpha 5.0.0 LIVE – „Nowe Horyzonty” (New Horizons).
+
+| Parametr | Wartość |
+|---|---|
+| Wersja lokalizacji | 2.0.0 |
+| Wersja Star Citizena | 5.0.0 LIVE |
+| Build źródłowy | 13468618 |
+| Zgodny build | 13468618 |
+| Autor tłumaczenia | Alex |
+
+### Dodano
+
+- Tłumaczenia wszystkich nowych misji oraz pozostałych elementów wprowadzonych w aktualizacji 5.0.0.
+
+### Zaktualizowano
+
+- Wszystkie cztery warianty lokalizacji (**PL-DIA**, **PL-NODIA**, **PL-EN-DIA** i **PL-EN-NODIA**).
+- Manifest wydania, w tym listę zgodnych buildów, rozmiary plików i sumy kontrolne SHA-256.
+
+### Dystrybucja
+
+Wspólny plik `user.cfg` pozostał bez zmian. Sumy SHA-256 wszystkich czterech opublikowanych plików `global.ini` są zgodne z plikami źródłowymi wydania.
+
+[Pliki wydania 2.0.0](https://github.com/5Alex8/StarCitizen-Polish-Localization/tree/ea9525642d7fb621e3a0f193927b18476386390c/LIVE)
+
+---
+
 ## [1.0.0] – 2026-12-08
 
 Pierwsze oficjalnie numerowane wydanie polskiej lokalizacji w ramach systemu dystrybucji APSC, stanowiące kontynuację dotychczasowych prac nad tłumaczeniem gry.
